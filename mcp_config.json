@@ -1,0 +1,9 @@
+{
+    "mcpServers": {
+        "web-scraper": {
+            "command": "python",
+            "args": ["-c", "import asyncio; from mcp.tools import run_mcp_server; asyncio.run(run_mcp_server())"],
+            "cwd": "d:\\mcp"
+        }
+    }
+}
